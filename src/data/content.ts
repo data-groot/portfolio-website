@@ -6,12 +6,12 @@ export const site = {
   lastName: "Mihir",
   surname: "Tatavarthi",
   monogram: "KM.T",
-  role: "ML Engineer / AI Solutions Architect",
+  role: "Data Engineering · Analytics · Data Science",
   taglines: [
-    "Building ML systems that ship",
-    "Cloud-native AI on AWS & Kubernetes",
-    "Data → Models → Production",
-    "LLM agents, RAG & real-world pipelines",
+    "Pipelines that scale, data you can trust",
+    "SQL · Python · Spark · AWS · Tableau",
+    "Raw data → Insights → Decisions",
+    "From dashboards to predictive models",
   ],
   email: "krishnamihir.t@gmail.com",
   linkedin: "https://www.linkedin.com/in/krishna-mihir-tatavarthi/",
@@ -20,22 +20,28 @@ export const site = {
   githubLabel: "github.com/data-groot",
   location: "Baltimore, MD",
   description:
-    "ML Engineer and AI Solutions Architect building LLM agents, RAG workflows, and production data pipelines on AWS, Supabase, and Kubernetes. MS Computer Science at UMBC. IEEE-published NLP researcher.",
+    "Data professional with 3 years across data engineering, analytics, and data science: scalable pipelines on AWS and Spark, KPI dashboards and pricing models that drive decisions, and published ML research (IEEE, IJARESM). MS Computer Science at UMBC.",
 };
 
 export const about = {
   statement:
-    "I build AI systems that survive contact with production: LLM agents, RAG pipelines, and the data infrastructure underneath them.",
+    "I turn raw data into things people can trust in production: pipelines, dashboards, and models that drive real decisions.",
   paragraphs: [
-    "I'm finishing my MS in Computer Science at UMBC (GPA 3.93), where my trajectory has run from classical ML research into cloud-native AI engineering: shipping agentic workflows with LangGraph and LangChain and wiring it all into secure, role-based APIs.",
-    "Before the model there is always the data. I've built batch and streaming ETL/ELT pipelines on AWS, orchestrated with Airflow and dbt, and I care as much about observability and data quality as I do about model accuracy. At Date Maroon, improving Mode Analytics dashboards was my daily work. I sat with the real users who depended on them, heard what slowed them down, and turned that feedback into faster queries and clearer reports.",
-    "My IEEE-published research on detecting machine-generated text sits right at the intersection I like most: rigorous ML with a real-world stake.",
+    "I work across the full data lifecycle, with 3 years of experience in data engineering, analytics, and data science, and I completed my MS in Computer Science at UMBC (GPA 3.93) in 2026. I build the pipelines that move and validate data, analyze it to answer business questions, and model it when a prediction is worth more than a report.",
+    "At Maroon Group I turn 100K+ daily hardware test records into validated datasets and made Athena queries up to 73% faster. Improving Mode Analytics dashboards is part of that daily work: I sit with the people who depend on them, hear what slows them down, and turn that feedback into faster queries and clearer reports. At VelocitiPM I built Kafka and SNS/SQS pipelines feeding 30+ AI agents.",
+    "My roots are in analytics. At Red.Health I analyzed fleet, trip, and financial data across 400+ ambulances and 550+ cities, building the pricing model and Tableau reporting that leadership used to make decisions. That is why I care as much about who uses the data as about how it gets there.",
+    "On the data science side, I've published ML research on detecting machine-generated text (IEEE) and health insurance fraud (IJARESM), and as a Graduate Research Assistant at UMBC I lifted pulsar detection recall from 82.3% to 89.6% on heavily imbalanced telescope data. Rigorous modeling with a real-world stake is the work I enjoy most.",
   ],
   facts: [
+    { label: "Experience", value: "3 years · Engineering, analytics, data science" },
     { label: "MS Computer Science", value: "UMBC · GPA 3.93 · 2026" },
+    { label: "B.Tech Computer Science", value: "SRM University AP · 2024" },
     { label: "Research", value: "2 papers published · IEEE, IJARESM" },
+    {
+      label: "Certifications",
+      value: "Azure Fundamentals · Power Platform Fundamentals · Amazon ML Summer School",
+    },
     { label: "Based in", value: "Baltimore, MD" },
-    { label: "Focus", value: "LLM systems · Data platforms · Cloud" },
   ],
 };
 
@@ -47,67 +53,90 @@ export type SkillCategory = {
 
 export const skillCategories: SkillCategory[] = [
   {
-    id: "ml",
-    label: "ML & AI",
+    id: "lang",
+    label: "Programming",
     skills: [
-      "LangChain",
-      "LangGraph",
-      "AI Agents",
-      "RAG",
-      "LLM APIs (OpenAI, Anthropic)",
-      "Hugging Face",
-      "PyTorch",
-      "scikit-learn",
-      "BERT",
-      "Pinecone",
-      "Prompt Engineering",
+      "Python",
+      "SQL",
+      "PySpark",
+      "R",
+      "JavaScript",
+      "Bash",
+      "Java",
+      "Pandas",
+      "NumPy",
     ],
   },
   {
     id: "data",
     label: "Data Engineering",
     skills: [
-      "PySpark",
       "Apache Spark",
+      "Apache Kafka",
       "Apache Airflow",
       "dbt",
-      "BigQuery",
-      "Snowflake",
-      "PostgreSQL",
-      "FastAPI",
-      "ETL Pipelines",
-      "AWS Glue",
-      "AWS Athena",
-      "S3",
+      "ETL/ELT",
+      "Apache Iceberg",
+      "Data Modeling",
+      "Hadoop",
     ],
   },
   {
     id: "cloud",
-    label: "Cloud & DevOps",
+    label: "Cloud & Platforms",
     skills: [
-      "AWS",
-      "Docker",
-      "Kubernetes",
-      "GitHub Actions",
-      "CI/CD",
-      "Supabase",
-      "Linux",
-      "Git",
+      "AWS S3",
+      "AWS Glue",
+      "AWS Athena",
+      "AWS Lambda",
+      "AWS SNS/SQS",
+      "AWS EC2",
+      "GCP BigQuery",
+      "GCP Vertex AI",
+      "Snowflake",
+      "Azure",
     ],
   },
   {
-    id: "lang",
-    label: "Languages & Web",
+    id: "db",
+    label: "Databases",
+    skills: ["PostgreSQL", "Supabase", "MongoDB"],
+  },
+  {
+    id: "bi",
+    label: "Analytics & BI",
     skills: [
-      "Python",
-      "SQL",
-      "TypeScript",
-      "JavaScript",
-      "C++",
-      "React",
-      "Next.js",
-      "Node.js",
+      "Tableau",
+      "Power BI",
+      "Mode Analytics",
+      "Excel",
+      "KPI Reporting",
+      "A/B Testing",
+      "Cohort & Funnel Analysis",
+      "SPC/CPK",
     ],
+  },
+  {
+    id: "ml",
+    label: "ML & Data Science",
+    skills: [
+      "scikit-learn",
+      "PyTorch",
+      "TensorFlow/Keras",
+      "Feature Engineering",
+      "Imbalanced Learning (SMOTE)",
+      "Model Evaluation",
+      "Hugging Face",
+      "Transformers",
+      "LangChain",
+      "LangGraph",
+      "Anthropic Claude",
+    ],
+  },
+  {
+    id: "devops",
+    label: "DevOps",
+    skills: ["Terraform", "Docker", "Kubernetes", "Git", "CI/CD"],
   },
 ];
 
@@ -125,54 +154,15 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id: "systematlas",
-    index: "01",
-    title: "SystemAtlas AI",
-    tag: "AI engineering intelligence platform",
-    blurb:
-      "Indexes a whole codebase, its databases, and its datasets into one evidence-backed knowledge graph, then answers questions about how the system fits together with real file-and-line proof instead of LLM guesses.",
-    details: [
-      "Full-stack platform (Node.js, Express, React) that statically indexes JavaScript, TypeScript, and Python repositories, SQL schemas, and CSV datasets into a cross-layer knowledge graph, tracing any value across seven layers from a frontend component down to the exact database column, with file and line evidence on every hop.",
-      "Architected a multi-agent system (LangGraph, LangChain) where a supervisor routes each question to parallel specialist agents for repositories, architecture, and datasets, invoking typed tools validated by Zod schemas.",
-      "Cut hallucinations with a deliberately non-LLM verification agent that re-checks every claim against the static index before composing an answer, labeling any hop it cannot confirm as unverified rather than inventing it.",
-      "Deployed to production on Google Cloud Run (Docker, Artifact Registry, Secret Manager) with Firebase authentication and per-user isolated workspaces, engineered safe by construction: a read-only single-SELECT SQL gate, read-only database connections, and sandboxed upload handling.",
-    ],
-    stack: [
-      "Node.js",
-      "React",
-      "LangGraph",
-      "LangChain",
-      "Google Cloud Run",
-      "Firebase",
-      "Docker",
-    ],
-    metrics: [
-      { value: "7", label: "layers traced end to end" },
-      { value: "3", label: "parallel specialist agents" },
-      { value: "0", label: "unverified hops passed as fact" },
-    ],
-    links: [
-      {
-        label: "Live demo",
-        href: "https://systematlas-134802582349.us-central1.run.app/",
-        primary: true,
-      },
-      {
-        label: "View on GitHub",
-        href: "https://github.com/data-groot/System-Atlas-AI",
-      },
-    ],
-  },
-  {
     id: "pipelinepulse",
-    index: "02",
+    index: "01",
     title: "PipelinePulse",
-    tag: "Multi-tenant ETL observability platform",
+    tag: "Real-time data pipeline observability platform",
     blurb:
       "Real-time observability for data pipelines that catches bad data and failed runs before anyone downstream notices.",
     details: [
-      "Built on a bronze → silver → gold medallion architecture with FastAPI, PostgreSQL, Airflow, and dbt, handling 10,000+ events per day at sub-200ms latency.",
-      "Automated data-quality checks intercept bad records before they propagate; a live Next.js dashboard streams pipeline health over WebSockets and flags anomalies as they happen.",
+      "Engineered a data-quality monitoring platform with FastAPI, PostgreSQL, Airflow, and dbt on a bronze → silver → gold medallion design, handling 10,000+ events per day at sub-200ms latency.",
+      "Automated quality checks flag and catch bad data before it propagates downstream; a live Next.js dashboard streams pipeline health over WebSockets with anomaly alerting.",
       "Containerized with Docker and shipped through Kubernetes with GitHub Actions CI/CD, cutting failure detection from hours to under 10 seconds.",
     ],
     stack: [
@@ -203,9 +193,9 @@ export const projects: Project[] = [
   },
   {
     id: "pulsar",
-    index: "03",
+    index: "02",
     title: "Pulsar Classification",
-    tag: "ML research · Graduate Research Assistant",
+    tag: "Data science · Graduate Research Assistant",
     blurb:
       "Production-ready ML pipeline that finds real pulsars in radio telescope survey data drowning in noise.",
     details: [
@@ -224,6 +214,47 @@ export const projects: Project[] = [
       {
         label: "View on GitHub",
         href: "https://github.com/data-groot/pulsar-star-prediction-service",
+      },
+    ],
+  },
+  {
+    id: "systematlas",
+    index: "03",
+    title: "SystemAtlas AI",
+    tag: "AI engineering intelligence platform",
+    blurb:
+      "Indexes a whole codebase, its databases, and its datasets into one evidence-backed knowledge graph, then answers questions about how the system fits together with real file-and-line proof instead of LLM guesses.",
+    details: [
+      "Full-stack platform (Node.js, Express, React) that statically indexes JavaScript, TypeScript, and Python repositories, SQL schemas, and CSV datasets into a cross-layer knowledge graph, tracing any value across seven layers from a frontend component down to the exact database column, with file and line evidence on every hop.",
+      "Architected a multi-agent system (LangGraph, LangChain) where a supervisor routes each question to parallel specialist agents for repositories, architecture, and datasets, invoking typed tools validated by Zod schemas.",
+      "Cut hallucinations with a deliberately non-LLM verification agent that re-checks every claim against the static index before composing an answer, labeling any hop it cannot confirm as unverified rather than inventing it.",
+      "Designed a resilient four-tier fallback pipeline (multi-agent → single ReAct agent → grounded completion → deterministic template) so the system stays evidence-backed and functional even without an LLM key, with model-agnostic failover between Anthropic and Gemini in production.",
+      "Deployed to production on Google Cloud Run (Docker, Artifact Registry, Secret Manager) with Firebase authentication and per-user isolated workspaces, engineered safe by construction: a read-only single-SELECT SQL gate, read-only database connections, and sandboxed upload handling.",
+    ],
+    stack: [
+      "Node.js",
+      "React",
+      "LangGraph",
+      "LangChain",
+      "Google Cloud Run",
+      "Firebase",
+      "Docker",
+    ],
+    metrics: [
+      { value: "7", label: "layers traced end to end" },
+      { value: "3", label: "parallel specialist agents" },
+      { value: "4", label: "fallback tiers, LLM optional" },
+      { value: "0", label: "unverified hops passed as fact" },
+    ],
+    links: [
+      {
+        label: "Live demo",
+        href: "https://systematlas-134802582349.us-central1.run.app/",
+        primary: true,
+      },
+      {
+        label: "View on GitHub",
+        href: "https://github.com/data-groot/System-Atlas-AI",
       },
     ],
   },
@@ -260,30 +291,8 @@ export const projects: Project[] = [
     ],
   },
   {
-    id: "ieee",
-    index: "05",
-    title: "Machine-Generated Text Detection",
-    tag: "IEEE publication · ICEC 2024",
-    blurb:
-      "Published NLP research: an LSTM/BERT detector that separates machine-written text from human writing at 99.16% accuracy.",
-    details: [
-      "Tatavarthi, K. M., “Detection of Machine Generated Text Using LLMs,” IEEE International Conference on Electronics & Computing (ICEC), 2024.",
-      "Designed and trained an LSTM/BERT detection model achieving 99.16% accuracy distinguishing machine-generated from human-written content, a defense-relevant capability as LLM output floods the web.",
-      "The research also explored the network-security side of the same problem, applying ML-based classification to DDoS attack detection.",
-    ],
-    stack: ["Python", "PyTorch", "BERT", "LSTM", "NLP"],
-    metrics: [{ value: "99.16%", label: "detection accuracy" }],
-    links: [
-      {
-        label: "Read on IEEE Xplore",
-        href: "https://ieeexplore.ieee.org/document/10837481",
-        primary: true,
-      },
-    ],
-  },
-  {
     id: "fraud",
-    index: "06",
+    index: "05",
     title: "Health Insurance Fraud Detection",
     tag: "Publication · IJARESM 2023",
     blurb:
@@ -303,6 +312,28 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    id: "ieee",
+    index: "06",
+    title: "Machine-Generated Text Detection",
+    tag: "IEEE publication · ICEC 2024",
+    blurb:
+      "Published NLP research: an LSTM/BERT detector that separates machine-written text from human writing at 99.16% accuracy.",
+    details: [
+      "Tatavarthi, K. M., “Detection of Machine Generated Text Using LLMs,” IEEE International Conference on Electronics & Computing (ICEC), 2024.",
+      "Designed and trained an LSTM/BERT detection model achieving 99.16% accuracy distinguishing machine-generated from human-written content, a defense-relevant capability as LLM output floods the web.",
+      "The research also explored the network-security side of the same problem, applying ML-based classification to DDoS attack detection.",
+    ],
+    stack: ["Python", "PyTorch", "BERT", "LSTM", "NLP"],
+    metrics: [{ value: "99.16%", label: "detection accuracy" }],
+    links: [
+      {
+        label: "Read on IEEE Xplore",
+        href: "https://ieeexplore.ieee.org/document/10837481",
+        primary: true,
+      },
+    ],
+  },
 ];
 
 export type ExperienceEntry = {
@@ -317,30 +348,32 @@ export type ExperienceEntry = {
 
 export const experience: ExperienceEntry[] = [
   {
-    id: "velociti",
-    role: "Software Engineer Intern",
-    company: "Velociti Inc.",
-    location: "Phoenix, AZ",
-    dates: "Feb 2026 – May 2026",
+    id: "maroon",
+    role: "Data Engineer",
+    company: "Maroon Group, Inc",
+    location: "Miami, FL",
+    dates: "Aug 2025 – Present",
     bullets: [
-      "Shipped 10+ production features for a customer-facing web app in React and TypeScript on Supabase and AWS CDK, improving reliability and user-facing performance by ~48%.",
-      "Built agentic AI workflows with LangGraph, LangChain, and RAG over Gemini and OpenAI-compatible LLMs, generating structured product-strategy artifacts from unstructured input via Supabase Edge Functions and PostgreSQL RPCs.",
-      "Enforced secure API design across the stack: authentication checks, input validation, and role-based access control.",
+      "Built AWS Glue-scheduled pipelines with Python and PySpark that transform 100K+ daily hardware test records across 80+ tables into validated datasets stored in S3 and queried through Athena.",
+      "Improved Athena query runtimes by up to 73% with partition pruning, early filtering, optimized joins, and Iceberg tables, extending reporting history from 3 to 6 months.",
+      "Engineered reusable test-data workflows across 10+ reporting pipelines using S3, AWS Glue, PySpark, and Athena, supporting test-quality and performance analysis across 23 LIDAR test plans.",
+      "Reduced exploratory SQL development time by 60% by integrating Anthropic Claude with schema metadata and join relationships to generate multi-table Athena query drafts across 80+ tables.",
     ],
-    stack: ["React", "TypeScript", "LangGraph", "Supabase", "AWS CDK"],
+    stack: ["Python", "PySpark", "AWS Glue", "Athena", "S3", "Iceberg", "Anthropic Claude"],
   },
   {
-    id: "datemaroon",
-    role: "Software Engineer Intern",
-    company: "Date Maroon",
-    location: "Florida, USA",
-    dates: "Sep 2025 – Jan 2026",
+    id: "velociti",
+    role: "Data Engineer",
+    company: "VelocitiPM",
+    location: "Phoenix, AZ",
+    dates: "Feb 2026 – Jun 2026",
     bullets: [
-      "Built batch and streaming ETL/ELT pipelines on AWS (Athena, Glue, S3) with Python, SQL, and PySpark, turning raw data into analytics-ready tables stakeholders could trust.",
-      "Rebuilt the slowest SQL behind Mode Analytics dashboards, making reports load 50% faster while doubling queryable history from 3 to 6 months.",
-      "Integrated LLM-powered SQL generation (OpenAI API) into pipeline development, cutting exploratory query development time by 60%.",
+      "Architected event-driven data pipelines using Python, Go, Kafka, AWS SNS/SQS, and Lambda, supporting 12+ workflows across 30+ AI agents while reducing P95 latency by 85%.",
+      "Developed end-to-end ETL/ELT and RAG workflows covering ingestion, validation, model registry, automated re-indexing, and monitoring, cutting incident resolution time from six hours to 30 minutes.",
+      "Enabled initiative scoring, theme linking, document ingestion, and structured AI-generated artifacts by designing PostgreSQL and Supabase data models, RPCs, and validation rules.",
+      "Standardized AWS infrastructure with Terraform and CI/CD, enabling reproducible deployments and increasing release cadence by 4x.",
     ],
-    stack: ["Python", "PySpark", "AWS", "SQL", "Mode Analytics", "OpenAI API"],
+    stack: ["Python", "Go", "Kafka", "AWS SNS/SQS", "Lambda", "Supabase", "Terraform"],
   },
   {
     id: "gra",
@@ -355,14 +388,17 @@ export const experience: ExperienceEntry[] = [
     stack: ["Python", "scikit-learn", "Pandas", "SMOTE"],
   },
   {
-    id: "salesforce",
-    role: "Virtual Salesforce Developer",
-    company: "Salesforce",
+    id: "redhealth",
+    role: "Data Analyst",
+    company: "Red.Health",
     location: "Hyderabad, India",
-    dates: "Apr 2023 – Jun 2023",
+    dates: "May 2022 – May 2024",
     bullets: [
-      "Built 3+ enterprise apps with Apex, REST APIs, and Lightning Web Components, automating manual workflows; earned Apex Specialist and Process Automation Specialist super badges.",
+      "Achieved 85% fleet utilization by analyzing 100K+ trip and vehicle records with SQL, Python, and PySpark to identify coverage gaps and optimize scheduling across 400+ ambulances.",
+      "Increased product margin to 31% by building a cost-per-kilometer pricing model in SQL and Python, incorporating fuel, maintenance, driver, vehicle, and route costs.",
+      "Contributed to a 19% increase in profitability by integrating trip and financial data to analyze cost-per-trip and revenue margins, driving pricing and cost-control decisions with executive leadership.",
+      "Centralized KPI reporting across 550+ cities and 300+ hospitals by transforming fleet, trip, financial, and customer data with SQL, Python, and PySpark into interactive Tableau dashboards.",
     ],
-    stack: ["Apex", "REST APIs", "LWC"],
+    stack: ["SQL", "Python", "PySpark", "Tableau"],
   },
 ];

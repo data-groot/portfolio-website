@@ -1,6 +1,6 @@
 # krishnamihir.dev
 
-Personal portfolio of **Krishna Mihir Tatavarthi** — ML Engineer / AI Solutions Architect.
+Personal portfolio of **Krishna Mihir Tatavarthi** — Data Engineering, Analytics & Data Science.
 
 **Live:** [krishnamihir.dev](https://krishnamihir.dev)
 

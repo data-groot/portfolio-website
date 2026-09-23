@@ -16,11 +16,11 @@ export default function Contact() {
 
         <Reveal>
           <p className="max-w-2xl text-2xl font-medium leading-snug text-cream md:text-3xl">
-            Open to ML engineering and AI architecture roles.
+            Open to data engineering, data analyst, and data scientist roles.
             <span className="text-fog">
               {" "}
-              If you&apos;re building something that needs models in
-              production, let&apos;s talk.
+              If you need pipelines, analysis, or models that people can
+              trust, let&apos;s talk.
             </span>
           </p>
         </Reveal>
