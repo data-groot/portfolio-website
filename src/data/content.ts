@@ -182,7 +182,7 @@ export const projects: Project[] = [
     links: [
       {
         label: "Live demo",
-        href: "https://pipelinepulse-web-hdnfdhiheq-uc.a.run.app/",
+        href: "https://pipelinepulse-web-573829805060.us-central1.run.app/",
         primary: true,
       },
       {
@@ -230,6 +230,7 @@ export const projects: Project[] = [
       "Cut hallucinations with a deliberately non-LLM verification agent that re-checks every claim against the static index before composing an answer, labeling any hop it cannot confirm as unverified rather than inventing it.",
       "Designed a resilient four-tier fallback pipeline (multi-agent → single ReAct agent → grounded completion → deterministic template) so the system stays evidence-backed and functional even without an LLM key, with model-agnostic failover between Anthropic and Gemini in production.",
       "Deployed to production on Google Cloud Run (Docker, Artifact Registry, Secret Manager) with Firebase authentication and per-user isolated workspaces, engineered safe by construction: a read-only single-SELECT SQL gate, read-only database connections, and sandboxed upload handling.",
+      "Added Blast Radius change-impact analysis (a reverse-dependency traversal of the graph that ranks every file a change would touch by risk) and a no-signup guest mode: Firebase anonymous sessions in a 30-minute, temp-storage-only workspace with per-session and per-IP quotas, purged automatically on expiry.",
     ],
     stack: [
       "Node.js",
@@ -249,7 +250,7 @@ export const projects: Project[] = [
     links: [
       {
         label: "Live demo",
-        href: "https://systematlas-134802582349.us-central1.run.app/",
+        href: "https://systematlas-300725924484.us-central1.run.app/",
         primary: true,
       },
       {
